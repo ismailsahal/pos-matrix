@@ -1,0 +1,107 @@
+// Pastel color palette — one per system column (cycles)
+export const SYSTEM_COLORS = [
+  { base: 'hsl(210, 58%, 84%)', light: 'hsl(210, 58%, 96%)', accent: 'hsl(210, 58%, 68%)', text: 'hsl(210, 58%, 28%)' },
+  { base: 'hsl(145, 48%, 80%)', light: 'hsl(145, 48%, 95%)', accent: 'hsl(145, 48%, 62%)', text: 'hsl(145, 48%, 26%)' },
+  { base: 'hsl(272, 48%, 84%)', light: 'hsl(272, 48%, 96%)', accent: 'hsl(272, 48%, 66%)', text: 'hsl(272, 48%, 28%)' },
+  { base: 'hsl(28,  68%, 83%)', light: 'hsl(28,  68%, 96%)', accent: 'hsl(28,  68%, 64%)', text: 'hsl(28,  68%, 28%)' },
+  { base: 'hsl(340, 58%, 84%)', light: 'hsl(340, 58%, 96%)', accent: 'hsl(340, 58%, 66%)', text: 'hsl(340, 58%, 28%)' },
+  { base: 'hsl(185, 52%, 82%)', light: 'hsl(185, 52%, 95%)', accent: 'hsl(185, 52%, 63%)', text: 'hsl(185, 52%, 26%)' },
+  { base: 'hsl(50,  62%, 82%)', light: 'hsl(50,  62%, 95%)', accent: 'hsl(50,  62%, 63%)', text: 'hsl(50,  62%, 24%)' },
+  { base: 'hsl(300, 42%, 84%)', light: 'hsl(300, 42%, 96%)', accent: 'hsl(300, 42%, 66%)', text: 'hsl(300, 42%, 28%)' },
+]
+
+export const MOCK_DATA = {
+  systems: [
+    { id: 's1', name: 'Square POS',   notebooklm_url: 'https://notebooklm.google.com' },
+    { id: 's2', name: 'Toast POS',    notebooklm_url: 'https://notebooklm.google.com' },
+    { id: 's3', name: 'Lightspeed',   notebooklm_url: 'https://notebooklm.google.com' },
+    { id: 's4', name: 'Shopify POS',  notebooklm_url: 'https://notebooklm.google.com' },
+    { id: 's5', name: 'Clover',       notebooklm_url: 'https://notebooklm.google.com' },
+  ],
+  features: [
+    { id: 'f1', name: 'Payment Processing',   value_type: 'score',   description: 'Range of payment methods, reliability and fees', display_order: 1 },
+    { id: 'f2', name: 'Inventory Management', value_type: 'boolean', description: 'Built-in inventory tracking capabilities',        display_order: 2 },
+    { id: 'f3', name: 'Employee Management',  value_type: 'score',   description: 'Staff scheduling, permissions, time tracking',    display_order: 3 },
+    { id: 'f4', name: 'Reporting & Analytics',value_type: 'score',   description: 'Quality and depth of business insights',          display_order: 4 },
+    { id: 'f5', name: 'Customer Loyalty',     value_type: 'boolean', description: 'Built-in loyalty and rewards program',            display_order: 5 },
+    { id: 'f6', name: 'Offline Mode',         value_type: 'boolean', description: 'Process sales without internet connection',       display_order: 6 },
+    { id: 'f7', name: 'Integration Ecosystem',value_type: 'score',   description: 'Breadth of third-party app integrations',         display_order: 7 },
+    { id: 'f8', name: 'Customer Support',     value_type: 'score',   description: 'Quality and availability of support',             display_order: 8 },
+  ],
+  featureValues: {
+    f1: {
+      s1: { score: 4.5, details: 'All major cards, NFC, Apple/Google Pay, ACH. Flat-rate processing. Excellent uptime and reliability.' },
+      s2: { score: 4.8, details: 'Purpose-built for restaurants. Split bills, tab management, custom tip flows. Market-leading for F&B.' },
+      s3: { score: 4.2, details: 'Multi-currency and multi-tender support. Works with most major processors. Strong for international use.' },
+      s4: { score: 4.3, details: 'Seamlessly integrated with Shopify Payments. Excellent for unified online/in-store reconciliation.' },
+      s5: { score: 4.0, details: 'Reliable processing via First Data/Fiserv. Good hardware options. Covers all standard payment types.' },
+    },
+    f2: {
+      s1: { boolean_value: true,  details: 'Real-time stock tracking, low-stock alerts, and basic PO management. Good for small–medium retail.' },
+      s2: { boolean_value: true,  details: 'Restaurant-specific: recipe costing, ingredient tracking, waste monitoring. Excellent for F&B.' },
+      s3: { boolean_value: true,  details: 'Best-in-class for retail: matrix inventory (size/colour variants), POs, supplier management.' },
+      s4: { boolean_value: true,  details: 'Outstanding unified stock across online and in-store. Best-in-class for omnichannel retail.' },
+      s5: { boolean_value: false, details: 'Basic tracking available but limited depth. Complex inventory needs require third-party apps.' },
+    },
+    f3: {
+      s1: { score: 3.8, details: 'Role-based permissions, time clock, basic scheduling. Full team management on paid plans.' },
+      s2: { score: 4.5, details: 'Excellent restaurant-specific staff management: scheduling, tip pooling, labour cost reporting, HR integrations.' },
+      s3: { score: 3.5, details: 'Adequate scheduling and permissions for most SMBs. Lacks advanced HR features.' },
+      s4: { score: 3.2, details: 'Focused on permissions and PIN access. More limited than restaurant-oriented competitors.' },
+      s5: { score: 4.0, details: 'Detailed permission levels, time tracking, and scheduling. Works well across diverse business types.' },
+    },
+    f4: {
+      s1: { score: 4.0, details: 'Real-time dashboards, sales trends, product performance. Clean UI. Custom reports on higher plans.' },
+      s2: { score: 4.5, details: 'Table turn times, daypart analysis, menu performance. Labour vs. sales reporting is class-leading.' },
+      s3: { score: 4.3, details: 'Deep retail and hospitality insights. Advanced visualisation and good export capabilities.' },
+      s4: { score: 4.5, details: 'Unified analytics across online and in-store. One of the best dashboards in the industry.' },
+      s5: { score: 3.5, details: 'Good standard reporting with customisable dashboards. Advanced analytics need third-party tools.' },
+    },
+    f5: {
+      s1: { boolean_value: true,  details: 'Square Loyalty: point accumulation, tiered rewards, customer profiles. Integrates with Square Marketing.' },
+      s2: { boolean_value: true,  details: 'Comprehensive loyalty with points, gift cards, and email marketing integration.' },
+      s3: { boolean_value: false, details: 'Native loyalty is limited. Third-party integration (e.g. Marsello) required for full functionality.' },
+      s4: { boolean_value: true,  details: 'Rich loyalty ecosystem via Shopify App Store (Smile.io, LoyaltyLion). Deep platform integration.' },
+      s5: { boolean_value: true,  details: 'Clover Rewards provides basic points and rewards. Simple to set up for small businesses.' },
+    },
+    f6: {
+      s1: { boolean_value: true,  details: 'Queues transactions locally, syncs automatically on reconnect. Covers sales and inventory.' },
+      s2: { boolean_value: true,  details: 'Robust offline mode critical for restaurants. Reliable even during extended outages.' },
+      s3: { boolean_value: true,  details: 'Solid offline functionality for retail and hospitality. Core operations available without internet.' },
+      s4: { boolean_value: false, details: 'Requires internet for most operations. A significant constraint in low-connectivity environments.' },
+      s5: { boolean_value: true,  details: 'Offline payment processing with automatic sync. Some features limited during offline periods.' },
+    },
+    f7: {
+      s1: { score: 4.2, details: '300+ integrations: accounting, e-commerce, scheduling and more. Well-documented APIs for custom builds.' },
+      s2: { score: 3.8, details: 'Good restaurant integrations (delivery, reservations, accounting) but limited general business apps.' },
+      s3: { score: 4.5, details: '250+ integrations across retail and hospitality verticals. Strong partnerships with leading tools.' },
+      s4: { score: 5.0, details: '8,000+ Shopify apps. Unmatched breadth — virtually any business need is covered.' },
+      s5: { score: 3.5, details: 'Decent options through Clover App Market. More limited than Square or Shopify.' },
+    },
+    f8: {
+      s1: { score: 3.5, details: 'Phone and chat 24/7 on premium plans. Active community forums. Free plan support is limited.' },
+      s2: { score: 4.5, details: 'Dedicated restaurant support 24/7 with F&B-knowledgeable staff. Excellent onboarding.' },
+      s3: { score: 4.0, details: 'Dedicated account managers for larger accounts. Good documentation and training resources.' },
+      s4: { score: 3.8, details: 'Chat, email, and an extensive help centre and community. Response times generally good.' },
+      s5: { score: 3.5, details: 'Quality varies by reseller. Direct Clover support available but experience can be inconsistent.' },
+    },
+  },
+  verticals: [
+    { id: 'v1', name: 'Restaurant' },
+    { id: 'v2', name: 'Retail' },
+    { id: 'v3', name: 'Service Business' },
+    { id: 'v4', name: 'Hospitality' },
+  ],
+  verticalFeaturePriorities: {
+    v1: [{ feature_id: 'f1', priority_rank: 1 }, { feature_id: 'f6', priority_rank: 2 }, { feature_id: 'f3', priority_rank: 3 }, { feature_id: 'f8', priority_rank: 4 }],
+    v2: [{ feature_id: 'f2', priority_rank: 1 }, { feature_id: 'f7', priority_rank: 2 }, { feature_id: 'f5', priority_rank: 3 }, { feature_id: 'f4', priority_rank: 4 }],
+    v3: [{ feature_id: 'f1', priority_rank: 1 }, { feature_id: 'f8', priority_rank: 2 }, { feature_id: 'f5', priority_rank: 3 }],
+    v4: [{ feature_id: 'f1', priority_rank: 1 }, { feature_id: 'f6', priority_rank: 2 }, { feature_id: 'f7', priority_rank: 3 }, { feature_id: 'f3', priority_rank: 4 }],
+  },
+  verticalSystemPriorities: {
+    v1: [{ system_id: 's2', priority_rank: 1 }, { system_id: 's1', priority_rank: 2 }],
+    v2: [{ system_id: 's4', priority_rank: 1 }, { system_id: 's3', priority_rank: 2 }],
+    v3: [{ system_id: 's1', priority_rank: 1 }, { system_id: 's5', priority_rank: 2 }],
+    v4: [{ system_id: 's2', priority_rank: 1 }, { system_id: 's3', priority_rank: 2 }],
+  },
+}
